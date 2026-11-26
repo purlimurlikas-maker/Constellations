@@ -358,6 +358,16 @@ const facts = {
     name: "Scorpius",
     text: "Scorpius is a zodiac constellation located in the Southern celestial hemisphere, where it sits near the center of the Milky Way, between Libra to the west and Sagittarius to the east. Scorpius is a constellation whose recognition predates Greek culture; it is one of the 48 constellations identified by the Greek astronomer Ptolemy in the second century."
   },
+  
+  sculptor: {
+    name: "Sculptor",
+    text: "Sculptor is a faint constellation in the southern sky with no star brighter than 4th magnitude. Scupltor was first described by French astronomer Nicolas-Louis de Lacaille. Sculptor is home to the south galactic pole."
+  },
+
+  scutum: {
+    name: "Scutum",
+    text: "Scutum is a small constellation. Its name is Latin for shield, and it was originally named Scutum Sobiescianum by Johannes Hevelius in 1684. Located just south of the celestial equator, its four brightest stars form a narrow diamond shape. It is one of the 88 IAU designated constellations defined in 1922."
+  },
 };
 
 
