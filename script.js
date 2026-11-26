@@ -353,6 +353,11 @@ const facts = {
     name: "Sagittarius",
     text: "Sagittarius is located in the southern hemisphere and is a prominent constellation of the zodiac. It is often depicted as a centaur, a mythical creature that is half-human and half-horse, drawing a bow."
   },
+
+  scorpius: {
+    name: "Scorpius",
+    text: "Scorpius is a zodiac constellation located in the Southern celestial hemisphere, where it sits near the center of the Milky Way, between Libra to the west and Sagittarius to the east. Scorpius is a constellation whose recognition predates Greek culture; it is one of the 48 constellations identified by the Greek astronomer Ptolemy in the second century."
+  },
 };
 
 
