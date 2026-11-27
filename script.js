@@ -368,6 +368,11 @@ const facts = {
     name: "Scutum",
     text: "Scutum is a small constellation. Its name is Latin for shield, and it was originally named Scutum Sobiescianum by Johannes Hevelius in 1684. Located just south of the celestial equator, its four brightest stars form a narrow diamond shape. It is one of the 88 IAU designated constellations defined in 1922."
   },
+
+  serpenscaput: {
+    name: "Serpens Caput",
+    text: "Serpens is divided into two parts, Serpens Caput (the Serpent's Head) and Serpens Cauda (the Serpent's Tail), and has its origins in ancient Greek and Roman mythology. It represents a serpent or snake and is often associated with the serpent that played a role in various mythological tales. Serpens is a unique constellation, as it is the only one divided into two separate sections on the celestial sphere."
+  },
 };
 
 
