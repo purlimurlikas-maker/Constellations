@@ -373,8 +373,47 @@ const facts = {
     name: "Serpens Caput",
     text: "Serpens is divided into two parts, Serpens Caput (the Serpent's Head) and Serpens Cauda (the Serpent's Tail), and has its origins in ancient Greek and Roman mythology. It represents a serpent or snake and is often associated with the serpent that played a role in various mythological tales. Serpens is a unique constellation, as it is the only one divided into two separate sections on the celestial sphere."
   },
+
+  serpenscauda: {
+    name: "Serpens Cauda",
+    text: "Serpens is divided into two parts, Serpens Caput (the Serpent's Head) and Serpens Cauda (the Serpent's Tail), and has its origins in ancient Greek and Roman mythology. It represents a serpent or snake and is often associated with the serpent that played a role in various mythological tales. Serpens is a unique constellation, as it is the only one divided into two separate sections on the celestial sphere."
+  },
 };
 
+const sections = Array.from(
+  document.querySelectorAll(".constellations .constellation-page")
+);
+const previousButton = document.getElementById("previous-section");
+const nextButton = document.getElementById("next-section");
+const sectionPosition = document.getElementById("section-position");
+let currentIndex = 0;
+
+function showSection(index) {
+  if (index < 0 || index >= sections.length) return;
+
+  currentIndex = index;
+  sections.forEach((section, i) => {
+    section.hidden = i !== currentIndex;
+  });
+
+  previousButton.disabled = currentIndex === 0;
+  nextButton.disabled = currentIndex === sections.length - 1;
+  sectionPosition.textContent = `${currentIndex + 1} / ${sections.length}`;
+}
+
+previousButton.addEventListener("click", () => showSection(currentIndex - 1));
+nextButton.addEventListener("click", () => showSection(currentIndex + 1));
+
+showSection(currentIndex);
+
+const randomButton = document.getElementById("random-constellation");
+const constellationSections = sections.filter(section => section.id);
+
+randomButton.addEventListener("click", () => {
+  const randomIndex = Math.floor(Math.random() * constellationSections.length);
+  const sectionIndex = sections.indexOf(constellationSections[randomIndex]);
+  showSection(sectionIndex);
+});
 
 document.addEventListener("click", function(e) {
   
@@ -399,3 +438,15 @@ function showInfo(id) {
   box.classList.remove("hidden");
 
 }
+
+document.querySelectorAll(".dropdown-content a[href^='#']").forEach(link => {
+  link.addEventListener("click", event => {
+    const id = decodeURIComponent(link.hash.slice(1));
+    const index = sections.findIndex(section => section.id === id);
+
+    if (index !== -1) {
+      event.preventDefault();
+      showSection(index);
+    }
+  });
+});

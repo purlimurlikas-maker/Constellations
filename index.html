@@ -12,6 +12,7 @@
     <button class="dropbtn">Find a specific constellation
       <i class="fa fa-caret-down"></i>
     </button>
+
    <div class="dropdown-content">
   <details>
     <summary>A</summary>
@@ -150,10 +151,22 @@
     <a href="#Sculptor">Sculptor</a>
     <a href="#Scutum">Scutum</a>
     <a href="#SerpensCaput">Serpens Caput</a>
+    <a href="#SerpensCauda">Serpens Cauda</a>
   </details>
 
 </div>
 </div>
+
+<button type="button" id="random-constellation" class="
+    button">
+  Take me to a random constellation
+</button>
+
+<nav class="section-navigation" aria-label="Section navigation">
+  <button type="button" id="previous-section">Previous</button>
+  <span id="section-position" aria-live="polite"></span>
+  <button type="button" id="next-section">Next</button>
+</nav>
 
 <div class="constellations">
 
@@ -2205,6 +2218,23 @@
     <circle cx="200" cy="720" r="4"></circle>
     <circle cx="202" cy="820" r="3"></circle>
     <circle cx="205" cy="1020" r="5"></circle>
+  </g>
+</svg>
+</section>
+
+<section class="constellation-page" id="SerpensCauda">
+<svg width="1200" height="1200" viewBox="0 0 1200 1200">
+  <g class="constellation"
+     onclick="showInfo('serpenscauda')">
+    
+    <line x1="30" y1="30" x2="330" y2="280" />
+    <line x1="330" y1="280" x2="520" y2="530" />
+    <line x1="520" y1="530" x2="670" y2="700" />
+    
+    <circle cx="30" cy="30" r="2"></circle>
+    <circle cx="330" cy="280" r="4"></circle>
+    <circle cx="520" cy="530" r="3"></circle>
+    <circle cx="670" cy="700" r="2"></circle>
   </g>
 </svg>
 </section>

@@ -1,6 +1,8 @@
 body {
   background: radial-gradient(circle at 50% 40%, #1a2350, #0b1026 70%);
   min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
 }
 
 h1, h3 {
@@ -58,9 +60,7 @@ svg {
   display: flex;
   width: 100vw;
   height: 100svh;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
+  overflow: hidden;
 }
 
 .constellation-page {
@@ -113,15 +113,12 @@ svg {
   }
 }
 
-
-/* The dropdown container */
 .dropdown {
   position: relative;
   display: inline-block;
   overflow: visible;
 }
 
-/* Dropdown button */
 .dropdown .dropbtn {
   font-size: 16px;
   border: none;
@@ -129,13 +126,13 @@ svg {
   color: white;
   padding: 14px 16px;
   background-color: #306bac;
-  font-family: inherit; /* Important for vertical align on mobile phones */
+  font-family: inherit; 
   margin: 0;
   border-radius: 12px;
 }
 
 
-.navbar a:hover, .dropdown:hover .dropbtn {
+.navbar a:hover, .dropdown:hover .dropbtn, .button:hover {
   background-color: #141b41;
 }
 
@@ -143,7 +140,6 @@ svg {
   background-color: #141b41;
 }
 
-/* Dropdown content (hidden by default) */
 .dropdown-content {
   display: none;
   position: absolute;
@@ -152,9 +148,10 @@ svg {
   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
   z-index: 1;
   border-radius: 12px;
+  max-height: calc(100vh - 60px);
+  overflow-y: auto;
 }
 
-/* Links inside the dropdown */
 .dropdown-content a {
   float: none;
   color: white;
@@ -164,12 +161,10 @@ svg {
   text-align: left;
 }
 
-/* Add a grey background color to dropdown links on hover */
 .dropdown-content a:hover {
   background-color: #141b41;
 }
 
-/* Show the dropdown menu on hover */
 .dropdown:hover .dropdown-content {
   display: block;
 }
@@ -196,4 +191,51 @@ svg {
 
 .dropdown-content details a {
   padding-left: 28px;
+}
+
+.constellation-page[hidden] {
+  display: none;
+}
+
+.section-navigation {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.section-navigation button {
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 12px;
+  background: #306bac;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.section-navigation button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#section-position {
+  color: white;
+}
+
+.button {
+  font-size: 16px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: #306bac;
+  font-family: inherit; 
+  margin: 0;
+  border-radius: 12px;
 }
