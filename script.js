@@ -398,6 +398,11 @@ const facts = {
     name: "Triangulum",
     text: "Triangulum's origin can be traced back to ancient Greek times, where this triangle of stars was used to inscribe the Greek letter Delta “Δ” into the stars. This brought in the alternative constellation name “Deltoton” in antiquity but its function (according to ancient Greek authors) on ancient celestial globes was the attribution of the celestial sphere to the god (Greek: “dios”, Latin “deus”, always meaning “god”), the god who created or ruled the starry night sky."
   },
+
+  triangulumaustrale: {
+    name: "Triangulum Australe",
+    text: "The constellation Triangulum Australe, which represents the Southern Triangle, was first depicted by Flemmish astronomer Petrus Plancius in 1589 and its three brightest stars form a nearly equilateral triangle."
+  },
 };
 
 const sections = Array.from(
