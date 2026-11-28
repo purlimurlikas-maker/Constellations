@@ -378,6 +378,16 @@ const facts = {
     name: "Serpens Cauda",
     text: "Serpens is divided into two parts, Serpens Caput (the Serpent's Head) and Serpens Cauda (the Serpent's Tail), and has its origins in ancient Greek and Roman mythology. It represents a serpent or snake and is often associated with the serpent that played a role in various mythological tales. Serpens is a unique constellation, as it is the only one divided into two separate sections on the celestial sphere."
   },
+
+  sextans: {
+    name: "Sextans",
+    text: "Sextans, representing a sextant, was created in 1687 by Polish Astronomer Johannes Hevelius and originally called Sextans Uraniae. constellation is depicted as an astronomical sextant, an instrument commonly used by astronomer of the time. Sextans lies close to the celestial equator so it is visible from most of the world (although it is low in they sky for arctic and antarctic regions!) Sextans is close to the ecliptic. Although it is not one of the constellations of the zodiac, the planets and Moon occasionally cross a portion of Sextans."
+  },
+
+  taurus: {
+    name: "Taurus",
+    text: "Taurus, one of the oldest and most recognizable constellations in the night sky, has its origins has its origin in ancient Sumer. It depicts The Bull of Heaven, a gigantic creature that was slaughtered by Gilgamesh, king of Uruk, to protect his people. Therefore it is depicted half in the sky. The Bull of Heaven was considered a gate-keeper for the Sun when it goes from the southern to the northern hemisphere (first constellation after spring equinox). Its counterpart in autumn is “the bull of the earth”, a metaphor for the scorpion. Therefore, Taurus and Scorpius are opposite each other in the zodiac."
+  },
 };
 
 const sections = Array.from(
