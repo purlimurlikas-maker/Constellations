@@ -388,6 +388,16 @@ const facts = {
     name: "Taurus",
     text: "Taurus, one of the oldest and most recognizable constellations in the night sky, has its origins has its origin in ancient Sumer. It depicts The Bull of Heaven, a gigantic creature that was slaughtered by Gilgamesh, king of Uruk, to protect his people. Therefore it is depicted half in the sky. The Bull of Heaven was considered a gate-keeper for the Sun when it goes from the southern to the northern hemisphere (first constellation after spring equinox). Its counterpart in autumn is “the bull of the earth”, a metaphor for the scorpion. Therefore, Taurus and Scorpius are opposite each other in the zodiac."
   },
+
+  telescopium: {
+    name: "Telescopium",
+    text: "Telescopium, representing a telescope, is a modern addition to the celestial map and does not have a deep mythological origin. It was introduced by the French astronomer Abbé Nicolas-Louis de Lacaille in the eighteenth century during his exploration of the southern hemisphere skies from South Africa. Lacaille, known for his precision in astronomical measurements, charted new constellations in the largely uncharted southern celestial regions. The name Telescopium reflects the scientific and exploratory spirit of the Age of Enlightenment, recognizing the critical role that telescopes played in expanding our understanding of the cosmos. Telescopium stands as a tribute to the advancement of astronomy and the tools used to explore the Universe beyond our world."
+  },
+
+  triangulum: {
+    name: "Triangulum",
+    text: "Triangulum's origin can be traced back to ancient Greek times, where this triangle of stars was used to inscribe the Greek letter Delta “Δ” into the stars. This brought in the alternative constellation name “Deltoton” in antiquity but its function (according to ancient Greek authors) on ancient celestial globes was the attribution of the celestial sphere to the god (Greek: “dios”, Latin “deus”, always meaning “god”), the god who created or ruled the starry night sky."
+  },
 };
 
 const sections = Array.from(
