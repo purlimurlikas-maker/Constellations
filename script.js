@@ -413,6 +413,16 @@ const facts = {
     name: "Ursa Major",
     text: "Ursa Major is a large, bright constellation in the northern sky. The Big Dipper is a recognizable asterism contained in Ursa Major. Ursa Major is the “Great Bear” and one of the original 48 constellations listed by Ptolemy in the second century CE. Ursa Major is the “Great Bear” and one of the traditional Greek constellations described in Ptolemy of Alexandria’s 2nd century compilation of 48 constellations. The Big Dipper is called the Northern Dipper in ancient China and the Wagon in ancient Mesopotamia. The much larger image of the bear was imagined by the Greeks as the constellation was used to point wanderers to the “land of the bears” in the far north (from Greece/ Turkey)."
   },
+
+  ursaminor: {
+    name: "Ursa Minor",
+    text: "Ursa Minor is a constellation in the northern hemisphere. The latin name means ‘Lesser Bear. It's is informally know as the Little Dipper. Ursa Minor contains the star Polaris, also known as the Pole Star. Polaris currently lies very close to the north celestial pole and all stars in the sky appear to rotate around Polaris. Polaris has been used in celestial navigation for hundreds of years."
+  },
+
+  vela: {
+    name: "Vela",
+    text: "In the late 1590, Dutch navigators had expanded the ancient Greek constellation of Argo Navis, The Ship, making its body much larger and adding sails (the original Greek ship did not have sails but only a mast marked with stars). In the 1750s, the French astronomer Abbé Nicolas-Louis de Lacaille during his pioneering work charting the southern celestial skies in the eighteenth century from South Africa, split up the then huge constellation that covered a large section of the southern Milky Way. He coined the terms of the subconstellations in Latin like “Sails of Argo” which then became constellation names; “Vela” is Latin for Sails."
+  },
 };
 
 const sections = Array.from(
