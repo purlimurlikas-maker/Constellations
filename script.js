@@ -403,6 +403,16 @@ const facts = {
     name: "Triangulum Australe",
     text: "The constellation Triangulum Australe, which represents the Southern Triangle, was first depicted by Flemmish astronomer Petrus Plancius in 1589 and its three brightest stars form a nearly equilateral triangle."
   },
+
+  tucana: {
+    name: "Tucana",
+    text: "The constellation of Tucana, representing a toucan, is a relatively modern addition to the celestial map, introduced in 1598 by Flemmish astronomer Petrus Plancius. The name Tucana reflects the toucan, a colorful and distinctive bird native to South America and other tropical regions. Tucana is a faint constellation and its brightest star, Alpha Tucanae, shines at magnitude 2.87."
+  },
+
+  ursamajor: {
+    name: "Ursa Major",
+    text: "Ursa Major is a large, bright constellation in the northern sky. The Big Dipper is a recognizable asterism contained in Ursa Major. Ursa Major is the “Great Bear” and one of the original 48 constellations listed by Ptolemy in the second century CE. Ursa Major is the “Great Bear” and one of the traditional Greek constellations described in Ptolemy of Alexandria’s 2nd century compilation of 48 constellations. The Big Dipper is called the Northern Dipper in ancient China and the Wagon in ancient Mesopotamia. The much larger image of the bear was imagined by the Greeks as the constellation was used to point wanderers to the “land of the bears” in the far north (from Greece/ Turkey)."
+  },
 };
 
 const sections = Array.from(
