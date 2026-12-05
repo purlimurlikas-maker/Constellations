@@ -1,6 +1,6 @@
 Constellations - a website about all of the 88 modern constellations.
 
-<img width="1436" height="809" alt="Screenshot 2026-12-05 at 15 25 50" src="https://github.com/user-attachments/assets/bcf60670-cd20-4546-a308-3344ad70b5cb" />
+<img width="690" height="467" alt="Screenshot 2026-12-05 at 15 31 58" src="https://github.com/user-attachments/assets/6cc591fd-43a0-46f3-9965-0bdf7700644f" />
 
 Try my website!!! -> https://purlimurlikas-maker.github.io/Constellations/
 
