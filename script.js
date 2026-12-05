@@ -428,6 +428,16 @@ const facts = {
     name: "Virgo",
     text: "This constellation was originally called The Furrow with a Barley Stalk and associated with a goddess of fertility in ancient Mesopotamia. In the agricultural calendar it calling for the second grain harvest of the year (in autumn, after the date harvests of late summer) as barley grows rather fast. The constellation has always been The Furrow until the invention of the zodiac around 400 (plusminus 10 years) BCE in Babylon. At that time, there was a strong volcanic eruption on Sicily which led to misharvests in vast parts of the Mediterranean, and, thus, increased the cult for the goddess(es) of fertility. In that time, The Furrow was changed into The Maiden. Ancient Greek mythographers suggest at least five goddesses who were seen in this heavenly maiden: The Egyptian Isis, the Syriac Atergatis, the Babylonian Ishtar (also depicted in Andromeda), or the Greek goddesses Dike (for justice) or Demeter (for fertility)."
   },
+
+  volans: {
+    name: "Volans",
+    text: "Volans is a constellation in the southern sky that represents a flying fish, its name a shortened form of its original name, Piscis Volans."
+  },
+
+  vulpecula: {
+    name: "Vulpecula",
+    text: "This constellation was invented in 1687 by Johannes Hevelius. Originally depicting a fox holding a goose, over time people have started to leave out the goose."
+  },
 };
 
 const sections = Array.from(
