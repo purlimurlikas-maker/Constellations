@@ -423,6 +423,11 @@ const facts = {
     name: "Vela",
     text: "In the late 1590, Dutch navigators had expanded the ancient Greek constellation of Argo Navis, The Ship, making its body much larger and adding sails (the original Greek ship did not have sails but only a mast marked with stars). In the 1750s, the French astronomer Abbé Nicolas-Louis de Lacaille during his pioneering work charting the southern celestial skies in the eighteenth century from South Africa, split up the then huge constellation that covered a large section of the southern Milky Way. He coined the terms of the subconstellations in Latin like “Sails of Argo” which then became constellation names; “Vela” is Latin for Sails."
   },
+
+  virgo: {
+    name: "Virgo",
+    text: "This constellation was originally called The Furrow with a Barley Stalk and associated with a goddess of fertility in ancient Mesopotamia. In the agricultural calendar it calling for the second grain harvest of the year (in autumn, after the date harvests of late summer) as barley grows rather fast. The constellation has always been The Furrow until the invention of the zodiac around 400 (plusminus 10 years) BCE in Babylon. At that time, there was a strong volcanic eruption on Sicily which led to misharvests in vast parts of the Mediterranean, and, thus, increased the cult for the goddess(es) of fertility. In that time, The Furrow was changed into The Maiden. Ancient Greek mythographers suggest at least five goddesses who were seen in this heavenly maiden: The Egyptian Isis, the Syriac Atergatis, the Babylonian Ishtar (also depicted in Andromeda), or the Greek goddesses Dike (for justice) or Demeter (for fertility)."
+  },
 };
 
 const sections = Array.from(
