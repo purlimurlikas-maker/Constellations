@@ -20,3 +20,4 @@ This website was made so you can learn your constellations!!
 Acknowledgements:
 I got the idea for this website from my mum
 I used AI to get the website started (like how to even make it), and I used AI to answer different questions about my problems and other things I didn't know
+Most of the descriptions are from https://noirlab.edu/public/education/constellations/
